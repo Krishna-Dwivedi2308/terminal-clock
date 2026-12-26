@@ -1,0 +1,8 @@
+{
+  "uuid": "terminal-clock@local",
+  "name": "Terminal Clock Overlay",
+  "description": "Floating always-on-top pill on every monitor showing the terminal-clock timer countdown or the live clock.",
+  "shell-version": ["45", "46", "47", "48", "49", "50"],
+  "url": "",
+  "version": 1
+}
