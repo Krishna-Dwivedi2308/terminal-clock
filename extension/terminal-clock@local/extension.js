@@ -65,6 +65,8 @@ export default class TerminalClockExtension extends Extension {
                 reactive: false,
                 can_focus: false,
                 track_hover: false,
+                x_expand: true,
+                x_align: Clutter.ActorAlign.END,
                 style_class: 'terminal-clock-pill',
             });
             const label = new St.Label({

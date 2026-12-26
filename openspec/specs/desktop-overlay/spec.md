@@ -27,12 +27,12 @@ The terminal application SHALL publish its timer state to `$XDG_RUNTIME_DIR/term
 - **THEN** the write is atomic so readers see either the old or the new complete document
 
 ### Requirement: Floating pill on every monitor
-The extension SHALL render a rounded floating pill centered at the top of each connected monitor. It MUST stay above normal and fullscreen windows, MUST remain visible across all workspaces, and MUST NOT take keyboard focus or block pointer input to windows beneath it.
+The extension SHALL render a rounded floating pill anchored at the bottom-right corner of each connected monitor, inset from the bottom and right edges by a margin. It MUST stay above normal and fullscreen windows, MUST remain visible across all workspaces, and MUST NOT take keyboard focus or block pointer input to windows beneath it.
 
 #### Scenario: Pill appears on every monitor
 - **GIVEN** multiple monitors are connected
 - **WHEN** the extension is active
-- **THEN** one pill is rendered centered at the top of each monitor
+- **THEN** one pill is rendered anchored at the bottom-right of each monitor with a margin from the bottom and right edges
 
 #### Scenario: Visible over windows and workspaces
 - **GIVEN** the extension is active
